@@ -1,7 +1,7 @@
 /* Manual Google Sheets sync. No background/automatic sync is performed. */
 (function () {
   'use strict';
-  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzKyDvE8Ih9q0KRZQyFVaic4EXbBPPC6sug2pUQNgsCQzpNXF8sjDrmLojcZlV7a_DZhw/exec';
+  https://script.google.com/macros/s/AKfycbxD0wciKM7D-N0-EuivqwYYhmTelru8zf9qgQCNdhR-2YeYDi--TWiimqezBgqZgds2/exec
   // Must exactly match CONFIG.API_KEY in Code.gs. Rotate the key before production use.
   const API_KEY = 'Farhangoraya@195m';
   const BATCH_SIZE = 300;
